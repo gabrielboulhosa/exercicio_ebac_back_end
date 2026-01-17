@@ -38,11 +38,18 @@ public class Notas {
 
     public Double calculaMedia() {
         Double media = (portugues + matematica + ciencias + historia) / 4D;
-        if (media < 7) {
+        if (media >= 7) {
+
+            System.out.println("Média: " + media + " - APROVADO");
+
+        } else if (media >= 5) {
+
+            System.out.println("Média: " + media + " - RECUPERAÇÃO ");
+
+        } else {
 
             System.out.println("Média: " + media + " - REPROVADO");
-        } else {
-            System.out.println("Média: " + media + " - APROVADO");
+
         }
         return media;
     }
